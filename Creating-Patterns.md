@@ -12,7 +12,6 @@ To create a pattern in the configuration file, you can copy and paste the follow
 `
 <br><br>
 Personally to create patterns, I will go in game, spawn the vehicle, and use something like vMenu to enable/disable the extras and find which order I prefer the extras to flash in.
-<br>
-<hr>
+<br><br>
 Below is an example of a configuration file:<br>
 ![](https://github.com/Abel-Gaming/Advanced-Lighting-System/blob/main/Media/Screenshot%202024-05-08%20015912.png?raw=true)
