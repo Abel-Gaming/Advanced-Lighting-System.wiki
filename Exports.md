@@ -1,4 +1,4 @@
-### Advanced Lighting System Exports
+### Advanced Lighting System Exports (Currently Disabled)
 * ArePrimaryLightsActivated = bool
 * AreSecondaryLightsActivated = bool
 * AreWarningLightsActivated = bool
