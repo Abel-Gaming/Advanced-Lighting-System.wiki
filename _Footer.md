@@ -1,0 +1,1 @@
+**ALS – Advanced Lighting System** by Abel Gaming · Based on [[FiveM ELS by MrDaGree](https://github.com/MrDaGree/ELS-FiveM)](https://github.com/MrDaGree/ELS-FiveM) · [[Report a problem](https://claude.ai/chat/Troubleshooting#still-stuck)](Troubleshooting#still-stuck)
