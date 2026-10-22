@@ -1,24 +1,4 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Controls</h1>
-<h2>Default keys</h2>
-<p>Every key can be changed by each player in <strong>Settings → Key Bindings → FiveM</strong>. Look for the entries starting with <em>Toggle</em>, <em>Siren Tone</em>, <em>Lock ALS</em> and <em>ALS: Open vehicle editor</em>.</p>
-
-Key | Action
--- | --
-Q | Toggle Primary lights (S-3)
-K | Toggle Secondary lights (S-2)
-J | Toggle Warning lights (S-1)
-Left Alt | Wail siren
-Y | Yelp siren
-H | Priority siren
-N | Hi-Lo siren
-F7 | Open the ALS editor, or return to it after "Look around"
-Unbound (F24) | Lock / unlock ALS controls
-
-</body></html><!--EndFragment-->
-</body>
-</html># Controls
+# Controls
 
 ## Default keys
 
@@ -49,7 +29,7 @@ Every key can be changed by each player in **Settings → Key Bindings → FiveM
 
 | Command | Who can use it | What it does |
 |---|---|---|
-| `/alseditor` | Players with editor access | Opens the [[In-Game Editor](https://claude.ai/chat/In-Game-Editor)](In-Game-Editor) |
+| `/alseditor` | Players with editor access | Opens the [In-Game Editor](In-Game-Editor) |
 | `/ALSPanel` | Everyone | Shows or hides the on-screen control panel |
 | `als_reload` | Server console only | Reloads saved editor data from `data/als_data.json` and sends it to every player |
 | `als_reset` | Server console only | Clears saved editor data. Restart ALS afterwards to go back to `config.lua` |

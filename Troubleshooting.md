@@ -32,7 +32,7 @@ Changing extras can repair damage in GTA. ALS turns auto-repair off on vehicles 
 ### Other extras, like my push bar, turn off
 ALS only switches off extras that are used in a pattern. If a cosmetic extra turns off, it's in one of your patterns. Remove it from the pattern's steps.
 
-## [Sirens](https://claude.ai/chat/Sirens#wm-server-sirens)
+## Sirens
 
 ### Siren doesn't play
 - **Primary lights must be on**, unless `Config.SirenAlwaysAllowed = true`.
@@ -45,7 +45,7 @@ Restarting ALS stops all siren sounds. If it keeps happening, please open an iss
 ## Editor
 
 ### "You don't have permission to use the ALS editor."
-You need the editor permission or to be listed in `Config.EditorAllowedPlayers`. See [[Editor Permissions](https://claude.ai/chat/Editor-Permissions)](Editor-Permissions). Restart the server after changing `server.cfg`.
+You need the editor permission or to be listed in `Config.EditorAllowedPlayers`. See [Editor Permissions](Editor-Permissions). Restart the server after changing `server.cfg`.
 
 ### F7 does nothing
 - Another resource may use F7. Rebind *"ALS: Open vehicle editor"* in **Settings → Key Bindings → FiveM**, or use `/alseditor`.

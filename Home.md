@@ -3,22 +3,22 @@
 Welcome to the ALS wiki. **ALS** is an emergency lighting and siren system for FiveM by **Abel Gaming**: flashing extras in patterns, coloured light cast around the vehicle, four siren tones, and an in-game editor, all kept in step for every player.
 
 ## Getting started
-1. **[[Installation](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/Installation)](Installation)** – get ALS running on your server
-2. **[[Controls](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/Controls)](Controls)** – default keys, commands and the on-screen panel
-3. **[[In-Game Editor](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/In%E2%80%90Game-Editor)](In-Game-Editor)** – set up your vehicles without touching code
+1. **[Installation](Installation)** – get ALS running on your server
+2. **[Controls](Controls)** – default keys, commands and the on-screen panel
+3. **[In-Game Editor](In-Game-Editor)** – set up your vehicles without touching code
 
 ## Setting up vehicles
-- **[[Vehicle Setup](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/Vehicle-Setup)](Vehicle-Setup)** – add vehicles and environment lights
-- **[[Patterns](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/Patterns)](Patterns)** – make the lights flash the way you want
-- **[[Sirens](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/Sirens)](Sirens)** – siren tones and WM Server Sirens
+- **[Vehicle Setup](Vehicle-Setup)** – add vehicles and environment lights
+- **[Patterns](Patterns)** – make the lights flash the way you want
+- **[Sirens](Sirens)** – siren tones and WM Server Sirens
 
 ## Server owners
-- **[[Configuration](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/Configuration)](Configuration)** – every `config.lua` setting
-- **[[Editor Permissions](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/Editor-Permissions)](Editor-Permissions)** – control who can use the editor
-- **[[Troubleshooting](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/Troubleshooting)](Troubleshooting)** – fixes for common problems
+- **[Configuration](Configuration)** – every `config.lua` setting
+- **[Editor Permissions](Editor-Permissions)** – control who can use the editor
+- **[Troubleshooting](Troubleshooting)** – fixes for common problems
 
 ## Other
-- **[[Changelog](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/Changelog)](Changelog)**
+- **[Changelog](Changelog)**
 
 ---
 

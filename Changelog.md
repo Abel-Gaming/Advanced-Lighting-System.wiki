@@ -3,8 +3,8 @@
 ## v1.2 – In-Game Editor & Sync Overhaul
 
 ### New
-- **In-game editor** (F7 / `/alseditor`): set up vehicles, environment lights and patterns in game, with live preview, light markers, step preview, S-1/S-2/S-3 test buttons, Revert, Copy as Lua and Look around. Saving updates every player instantly. See In-Game-Editor.
-- **Editor permissions** through an ace (`Config.EditorAce`) or a player list (`Config.EditorAllowedPlayers`). See Editor Permissions.
+- **In-game editor** (F7 / `/alseditor`): set up vehicles, environment lights and patterns in game, with live preview, light markers, step preview, S-1/S-2/S-3 test buttons, Revert, Copy as Lua and Look around. Saving updates every player instantly. See [In-Game Editor](In-Game-Editor).
+- **Editor permissions** through an ace (`Config.EditorAce`) or a player list (`Config.EditorAllowedPlayers`). See [Editor Permissions](Editor-Permissions).
 - New config options: `Config.PatternDistance`, `Config.EnvLightDrawDistance`, `Config.EditorRequireAce`, `Config.EditorAce`, `Config.EditorAllowedPlayers`, `Config.EditorDataFile`.
 - New console commands: `als_reload`, `als_reset`.
 
@@ -26,5 +26,8 @@
 ### Upgrading from 1.1
 1. Replace the ALS folder, then copy your `Config.Vehicles` and `Config.Patterns` into the new `config.lua`.
 2. Make sure `set onesync on` is in `server.cfg`.
-3. Give yourself editor access (see Editor Permissions.
+3. Give yourself editor access (see [Editor Permissions](Editor-Permissions)).
 4. Restart the server.
+
+## Earlier versions
+<!-- Add your v1.1 and v1.0 release notes here. -->

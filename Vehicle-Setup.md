@@ -1,62 +1,10 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Vehicle Setup</h1>
-<p>A vehicle needs two things to work with ALS:</p>
-<ol>
-<li>It must be an <strong>emergency vehicle</strong> (vehicle class 18). This is set in the vehicle's <code>vehicles.meta</code>.</li>
-<li>It must be <strong>listed in ALS</strong>, either in <code>Config.Vehicles</code> or added with the <a href="https://claude.ai/chat/In-Game-Editor">In-Game Editor</a>.</li>
-</ol>
-<blockquote>
-<p>💡 The <a href="https://claude.ai/chat/In-Game-Editor">In-Game Editor</a> is the easiest way to do everything on this page: get in the car, press <strong>F7</strong>, and click <strong>"+ This car"</strong>.</p>
-</blockquote>
-<h2>Adding a vehicle in <code>config.lua</code></h2>
-<p>Vehicles are listed by their <strong>spawn name</strong>, the name you'd use with a spawn command:</p>
-<pre><code class="language-lua">Config.Vehicles = {
-    ["lspd1"] = {
-        Pattern = 1,
-        EnvironmentLights = {
-            { Bone = "extra_1", Offset = vector3(0.0, 0.0, 0.0), Color = "red",   Extras = {1,3} },
-            { Bone = "extra_1", Offset = vector3(0.0, 0.0, 0.0), Color = "blue",  Extras = {2,4} },
-            { Bone = "extra_1", Offset = vector3(0.0, 0.0, 0.0), Color = "white", Extras = {3,4} },
-        }
-    },
-}
-</code></pre>
-
-Field | What it is
--- | --
-Pattern | The number of the pattern from Config.Patterns this vehicle uses. See Patterns
-EnvironmentLights | The coloured light cast around the vehicle. Optional; leave it as {} for none
-
-
-<h3>Choosing a bone</h3>
-<ul>
-<li><code>extra_1</code>, <code>extra_2</code>, … sit where each extra is, which is usually right on the light bar. This is the easiest choice.</li>
-<li><code>siren1</code> to <code>siren20</code> are the light positions on many emergency models.</li>
-<li><code>bodyshell</code> or <code>chassis</code> are the centre of the car. Use an offset to move the light from there.</li>
-<li><code>headlight_l</code>, <code>taillight_r</code> and similar are also available.</li>
-</ul>
-<p>In the editor, the <strong>Bone</strong> box suggests only bones that exist on the car you're in, and the selected light shows as a <strong>glowing marker</strong> on the car so you can see where it sits.</p>
-<p>If a bone doesn't exist on the model, that light is skipped. Turn on <code>Config.EnableDebugging</code> to get a console message when this happens.</p>
-<h3>Tips</h3>
-<ul>
-<li>One light per colour per side usually looks best. For example, red over the left of the bar and blue over the right, each tied to the extras on that side.</li>
-<li>Use the offset to push light out in front of or behind the car, for example <code>vector3(0.0, 2.5, 0.5)</code> for in front.</li>
-<li>Light is drawn from the bone's position each frame, so it follows the car as it moves and turns.</li>
-</ul>
-<h2>See also</h2>
-<ul>
-<li><a href="https://claude.ai/chat/Patterns">Patterns</a> – make the extras flash</li>
-<li><a href="https://claude.ai/chat/In-Game-Editor">In-Game Editor</a> – do all of this in game</li>
-</ul></body></html><!--EndFragment-->
-</body>
-</html># Vehicle Setup
+# Vehicle Setup
 
 A vehicle needs two things to work with ALS:
 1. It must be an **emergency vehicle** (vehicle class 18). This is set in the vehicle's `vehicles.meta`.
-2. It must be **listed in ALS**, either in `Config.Vehicles` or added with the [[In-Game Editor](https://claude.ai/chat/In-Game-Editor)](In-Game-Editor).
+2. It must be **listed in ALS**, either in `Config.Vehicles` or added with the [In-Game Editor](In-Game-Editor).
 
-> 💡 The [[In-Game Editor](https://claude.ai/chat/In-Game-Editor)](In-Game-Editor) is the easiest way to do everything on this page: get in the car, press **F7**, and click **"+ This car"**.
+> 💡 The [In-Game Editor](In-Game-Editor) is the easiest way to do everything on this page: get in the car, press **F7**, and click **"+ This car"**.
 
 ## Adding a vehicle in `config.lua`
 
@@ -77,7 +25,7 @@ Config.Vehicles = {
 
 | Field | What it is |
 |---|---|
-| `Pattern` | The number of the pattern from `Config.[Patterns](https://claude.ai/chat/Patterns)` this vehicle uses. See [Patterns](Patterns) |
+| `Pattern` | The number of the pattern from `Config.Patterns` this vehicle uses. See [Patterns](Patterns) |
 | `EnvironmentLights` | The coloured light cast around the vehicle. Optional; leave it as `{}` for none |
 
 ## Extras
@@ -118,5 +66,5 @@ If a bone doesn't exist on the model, that light is skipped. Turn on `Config.Ena
 - Light is drawn from the bone's position each frame, so it follows the car as it moves and turns.
 
 ## See also
-- [[Patterns](https://claude.ai/chat/Patterns)](Patterns) – make the extras flash
-- [[In-Game Editor](https://claude.ai/chat/In-Game-Editor)](In-Game-Editor) – do all of this in game
+- [Patterns](Patterns) – make the extras flash
+- [In-Game Editor](In-Game-Editor) – do all of this in game
