@@ -47,4 +47,4 @@ ALS supports **[WM Server Sirens](https://github.com/Walsheyy/WMServerSirens)**,
 > The audio bank, sound set and tone names must all come from the same pack in the ID table, or the siren won't play.
 
 ## Siren not playing?
-See [Troubleshooting → Sirens](Troubleshooting#sirens).
+See [Troubleshooting → Sirens](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/Troubleshooting#sirens).

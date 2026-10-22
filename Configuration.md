@@ -2,7 +2,7 @@
 
 All settings live in **`config.lua`**. Restart ALS after changing it (`restart ALS` in the server console).
 
-> **Using the in-game editor?** Once you've saved in the editor, the vehicles and patterns in `data/als_data.json` are used **instead of** `Config.Vehicles` and `Config.Patterns` in this file. Every other setting on this page still comes from `config.lua`. See [In-Game Editor](In-Game-Editor#where-saves-go).
+> **Using the in-game editor?** Once you've saved in the editor, the vehicles and patterns in `data/als_data.json` are used **instead of** `Config.Vehicles` and `Config.Patterns` in this file. Every other setting on this page still comes from `config.lua`. See [In-Game Editor](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/In-Game-Editor#where-saves-go).
 
 ## General
 
@@ -27,10 +27,10 @@ All settings live in **`config.lua`**. Restart ALS after changing it (`restart A
 | Setting | Default | Description |
 |---|---|---|
 | `Config.SirenAlwaysAllowed` | `false` | `true` lets players use the siren without Primary lights on |
-| `Config.UseWMServerSirens` | `false` | Use [WM Server Sirens](Sirens#wm-server-sirens) instead of the default GTA sirens |
+| `Config.UseWMServerSirens` | `false` | Use [WM Server Sirens](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/Sirens#wm-server-sirens) instead of the default GTA sirens |
 | `Config.WMServerSirensAudioBank` | `'dlc_serversideaudio/oiss_ssa_vehaud_lspd_new'` | WM audio bank to load |
 | `Config.WMServerSirensSoundSet` | `'oiss_ssa_vehaud_lspd_new_soundset'` | WM sound set |
-| `Config.SirenTones` | 4 tones | Sound name for each tone. See [Sirens](Sirens) |
+| `Config.SirenTones` | 4 tones | Sound name for each tone. See [Sirens](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/Sirens) |
 
 ## Editor
 
@@ -38,14 +38,14 @@ All settings live in **`config.lua`**. Restart ALS after changing it (`restart A
 |---|---|---|
 | `Config.EditorRequireAce` | `true` | Only allowed players can open the editor and save. `false` lets **anyone** use it (not recommended) |
 | `Config.EditorAce` | `'als.editor'` | The ace permission that unlocks the editor |
-| `Config.EditorAllowedPlayers` | `{}` | Player IDs that can use the editor without the ace. See [Editor Permissions](Editor-Permissions) |
+| `Config.EditorAllowedPlayers` | `{}` | Player IDs that can use the editor without the ace. See [Editor Permissions](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/Editor-Permissions) |
 | `Config.EditorDataFile` | `'data/als_data.json'` | Where editor saves are stored, relative to the ALS folder |
 
 ## Vehicles and patterns
 
 These are big enough to have their own pages:
-- **`Config.Vehicles`** → [Vehicle Setup](Vehicle-Setup)
-- **`Config.Patterns`** → [Patterns](Patterns)
+- **`Config.Vehicles`** → [Vehicle Setup](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/Vehicle-Setup)
+- **`Config.Patterns`** → [Patterns](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/Patterns)
 
 ## Performance tips
 - Lower `Config.PatternDistance` and `Config.EnvLightDrawDistance` on busy servers. Lights far away are hard to see anyway.

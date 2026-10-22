@@ -29,7 +29,7 @@ Every key can be changed by each player in **Settings → Key Bindings → FiveM
 
 | Command | Who can use it | What it does |
 |---|---|---|
-| `/alseditor` | Players with editor access | Opens the [In-Game Editor](In-Game-Editor) |
+| `/alseditor` | Players with editor access | Opens the [In-Game Editor](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/In-Game-Editor) |
 | `/ALSPanel` | Everyone | Shows or hides the on-screen control panel |
 | `als_reload` | Server console only | Reloads saved editor data from `data/als_data.json` and sends it to every player |
 | `als_reset` | Server console only | Clears saved editor data. Restart ALS afterwards to go back to `config.lua` |

@@ -3,22 +3,22 @@
 Welcome to the ALS wiki. **ALS** is an emergency lighting and siren system for FiveM by **Abel Gaming**: flashing extras in patterns, coloured light cast around the vehicle, four siren tones, and an in-game editor, all kept in step for every player.
 
 ## Getting started
-1. **[Installation](Installation)** – get ALS running on your server
-2. **[Controls](Controls)** – default keys, commands and the on-screen panel
-3. **[In-Game Editor](In-Game-Editor)** – set up your vehicles without touching code
+1. **[Installation](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/Installation)** – get ALS running on your server
+2. **[Controls](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/Controls)** – default keys, commands and the on-screen panel
+3. **[In-Game Editor](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/In-Game-Editor)** – set up your vehicles without touching code
 
 ## Setting up vehicles
-- **[Vehicle Setup](Vehicle-Setup)** – add vehicles and environment lights
-- **[Patterns](Patterns)** – make the lights flash the way you want
-- **[Sirens](Sirens)** – siren tones and WM Server Sirens
+- **[Vehicle Setup](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/Vehicle-Setup)** – add vehicles and environment lights
+- **[Patterns](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/Patterns)** – make the lights flash the way you want
+- **[Sirens](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/Sirens)** – siren tones and WM Server Sirens
 
 ## Server owners
-- **[Configuration](Configuration)** – every `config.lua` setting
-- **[Editor Permissions](Editor-Permissions)** – control who can use the editor
-- **[Troubleshooting](Troubleshooting)** – fixes for common problems
+- **[Configuration](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/Configuration)** – every `config.lua` setting
+- **[Editor Permissions](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/Editor-Permissions)** – control who can use the editor
+- **[Troubleshooting](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/Troubleshooting)** – fixes for common problems
 
 ## Other
-- **[Changelog](Changelog)**
+- **[Changelog](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/Changelog)**
 
 ---
 

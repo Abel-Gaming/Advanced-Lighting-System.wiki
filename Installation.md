@@ -14,7 +14,7 @@
    ensure ALS
    ```
    If you already `ensure` the category folder ALS sits in (for example `ensure [development]`), you don't need the `ensure ALS` line.
-4. **Give yourself editor access.** Pick one of these (see [Editor Permissions](Editor-Permissions)):
+4. **Give yourself editor access.** Pick one of these (see [Editor Permissions](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/Editor-Permissions)):
    ```cfg
    add_ace group.admin als.editor allow
    add_principal identifier.fivem:YOUR_FIVEM_ID group.admin
@@ -46,5 +46,5 @@ ALS/
 ## Updating
 1. Back up your `config.lua` and the `data` folder.
 2. Replace the ALS folder with the new version.
-3. Put your `config.lua` settings and your `data` folder back. Check the [Changelog](Changelog) for any new config options.
+3. Put your `config.lua` settings and your `data` folder back. Check the [Changelog](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/Changelog) for any new config options.
 4. Restart ALS.

@@ -3,7 +3,7 @@
 The editor lets you set up vehicles and patterns **while in game**, see the changes on your car as you make them, and save them for every player. No server restart is needed.
 
 **Open it:** press **F7** or type `/alseditor`.
-You need editor access. See [Editor Permissions](Editor-Permissions).
+You need editor access. See [Editor Permissions](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/Editor-Permissions).
 
 > 💡 Sit in the vehicle you want to edit before opening the editor. Most tools, such as the bone list, light markers and step preview, work on the car you're in.
 
@@ -34,7 +34,7 @@ Click **+ Add light**, then set:
 
 **Click a light's card** to select it. A **glowing marker** appears on your car at that light's position, so you can line it up. **Copy** duplicates a light and **Remove** deletes it.
 
-See [Vehicle Setup](Vehicle-Setup#environment-lights) for tips.
+See [Vehicle Setup](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/Vehicle-Setup#environment-lights) for tips.
 
 ---
 
@@ -58,7 +58,7 @@ Each stage (Primary, Secondary, Warning) has its own list of steps.
 - **▶ Play pattern** goes back to normal flashing.
 - The preview also stops when you use the S-1, S-2 or S-3 test buttons, switch patterns, leave the Patterns tab, Revert or close the editor.
 
-See [Patterns](Patterns) for how patterns work and some ideas.
+See [Patterns](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/Patterns) for how patterns work and some ideas.
 
 ---
 

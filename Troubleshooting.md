@@ -36,7 +36,7 @@ ALS only switches off extras that are used in a pattern. If a cosmetic extra tur
 
 ### Siren doesn't play
 - **Primary lights must be on**, unless `Config.SirenAlwaysAllowed = true`.
-- **Using WM Server Sirens?** The audio bank, sound set and tone names in `config.lua` must match the WM pack, and WM must start before ALS. See [Sirens](Sirens#wm-server-sirens).
+- **Using WM Server Sirens?** The audio bank, sound set and tone names in `config.lua` must match the WM pack, and WM must start before ALS. See [Sirens](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/Sirens#wm-server-sirens).
 - Try `Config.UseWMServerSirens = false` to check whether the default GTA sounds work.
 
 ### Siren keeps playing after the car is gone
@@ -45,7 +45,7 @@ Restarting ALS stops all siren sounds. If it keeps happening, please open an iss
 ## Editor
 
 ### "You don't have permission to use the ALS editor."
-You need the editor permission or to be listed in `Config.EditorAllowedPlayers`. See [Editor Permissions](Editor-Permissions). Restart the server after changing `server.cfg`.
+You need the editor permission or to be listed in `Config.EditorAllowedPlayers`. See [Editor Permissions](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/Editor-Permissions). Restart the server after changing `server.cfg`.
 
 ### F7 does nothing
 - Another resource may use F7. Rebind *"ALS: Open vehicle editor"* in **Settings → Key Bindings → FiveM**, or use `/alseditor`.

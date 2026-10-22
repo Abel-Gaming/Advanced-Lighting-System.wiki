@@ -82,7 +82,7 @@ FlashDelay = 400
 ```
 
 ## Editing patterns in game
-The **Patterns** tab of the [In-Game Editor](In-Game-Editor) does all of this with clicks:
+The **Patterns** tab of the [In-Game Editor](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/In-Game-Editor) does all of this with clicks:
 - **Click a step**, or an extra in it, to hold that step steady on your car while you edit.
 - **▶ Play pattern** goes back to normal flashing so you can see the result.
 - **+ Step**, **↑** and **✕** add, move and remove steps.

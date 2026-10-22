@@ -1,6 +1,6 @@
 # Editor Permissions
 
-Only allowed players can open the [In-Game Editor](In-Game-Editor) and save changes. Everyone else can still use lights and sirens as normal.
+Only allowed players can open the [In-Game Editor](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/In-Game-Editor) and save changes. Everyone else can still use lights and sirens as normal.
 
 A player can use the editor if **either** of these is true:
 1. They have the editor's **ace permission**, or

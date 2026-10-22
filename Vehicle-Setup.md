@@ -2,9 +2,9 @@
 
 A vehicle needs two things to work with ALS:
 1. It must be an **emergency vehicle** (vehicle class 18). This is set in the vehicle's `vehicles.meta`.
-2. It must be **listed in ALS**, either in `Config.Vehicles` or added with the [In-Game Editor](In-Game-Editor).
+2. It must be **listed in ALS**, either in `Config.Vehicles` or added with the [In-Game Editor](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/In-Game-Editor).
 
-> 💡 The [In-Game Editor](In-Game-Editor) is the easiest way to do everything on this page: get in the car, press **F7**, and click **"+ This car"**.
+> 💡 The [In-Game Editor](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/In-Game-Editor) is the easiest way to do everything on this page: get in the car, press **F7**, and click **"+ This car"**.
 
 ## Adding a vehicle in `config.lua`
 
@@ -25,7 +25,7 @@ Config.Vehicles = {
 
 | Field | What it is |
 |---|---|
-| `Pattern` | The number of the pattern from `Config.Patterns` this vehicle uses. See [Patterns](Patterns) |
+| `Pattern` | The number of the pattern from `Config.Patterns` this vehicle uses. See [Patterns](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/Patterns) |
 | `EnvironmentLights` | The coloured light cast around the vehicle. Optional; leave it as `{}` for none |
 
 ## Extras
@@ -66,5 +66,5 @@ If a bone doesn't exist on the model, that light is skipped. Turn on `Config.Ena
 - Light is drawn from the bone's position each frame, so it follows the car as it moves and turns.
 
 ## See also
-- [Patterns](Patterns) – make the extras flash
-- [In-Game Editor](In-Game-Editor) – do all of this in game
+- [Patterns](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/Patterns) – make the extras flash
+- [In-Game Editor](https://github.com/Abel-Gaming/Advanced-Lighting-System/wiki/In-Game-Editor) – do all of this in game
